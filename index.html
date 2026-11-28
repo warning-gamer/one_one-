@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Portafolio de William “Bill” Overbeck, veterano de Vietnam y líder de los sobrevivientes de Left 4 Dead.">
+  <title>Bill Overbeck · Left 4 Dead</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="nuevo-estilo.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="inicio">
+
+  <header class="cabecera">
+    <nav class="menu" aria-label="Menú principal">
+      <ul>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#formacion">Formación</a></li>
+        <li><a href="#intereses">Intereses</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <p class="saludo" id="saludo">Hola</p>
+    <h1>William “Bill” Overbeck</h1>
+    <p>Veterano de Vietnam · Líder de los sobrevivientes de Left 4 Dead</p>
+    <button type="button" class="boton-tema" id="boton-tema">Modo oscuro</button>
+  </header>
+
+  <main>
+    <section class="tarjeta" id="sobre-mi">
+      <img src="proyecto 2.jpg.jpeg" alt="Bill con su boina verde y un rifle de asalto" class="foto" width="120" height="120">
+      <p class="dato">Sobre mí</p>
+      <h2>El más veterano del grupo</h2>
+      <p>Soy el sobreviviente de mayor edad de <strong>Left 4 Dead</strong> (me calculan en mis sesenta). Serví en Vietnam con las Fuerzas Especiales del Ejército de EE. UU. (Boinas Verdes) y, aunque llevo años fuera del servicio, sigo usando mi boina verde. Mi experiencia de combate y mi carácter firme me convirtieron en el líder natural del grupo que cruza Pensilvania rumbo a Georgia.</p>
+      <p>En el juego me da voz el actor Jim French.</p>
+      <p class="extra oculto">Antes del apocalipsis zombi pasé décadas sin encontrar un propósito claro en la vida civil; fue precisamente la infección la que me devolvió el sentido del deber que tenía en el campo de batalla.</p>
+      <button type="button" class="boton boton-secundario" id="leer-mas">Leer más</button>
+
+      <h3>Mis metas</h3>
+      <ol class="metas">
+        <li>Cruzar la ciudad y llegar a la evacuación.</li>
+        <li>Cuidar al equipo, sobre todo a los más jóvenes.</li>
+        <li>No celebrar antes de estar fuera de peligro.</li>
+      </ol>
+      <a href="#contacto" class="boton">Contáctame</a>
+      <a href="#proyectos" class="boton boton-secundario">Ver proyectos</a>
+    </section>
+
+    <section class="tarjeta" id="habilidades">
+    <h2>Habilidades</h2>
+    <p>Cuando es el último superviviente en pie, sus sentidos se agudizan, permitiéndole localizar salidas de escape y suministros a gran distancia.</p>
+    <p>Protege a los aliados recién rescatados. Al salvar a un compañero de una situación crítica, ambos ganan resistencia temporal al daño letal para escapar.</p>
+   <p>La experiencia en combate le permite levantarse por sí mismo cuando cae incapacitado una vez por partida, recuperándose mucho más rápido.</p>
+
+      <ul class="lista-habilidades" id="lista-habilidades"></ul>
+    </section>
+
+    <section class="tarjeta" id="servicios">
+      <h2>Servicios</h2>
+      <p>Lo que aporto a cualquier grupo de sobrevivientes:</p>
+      <p>veterano de vietnam</p>
+      <div class="fila" id="servicios-lista"></div>
+    </section>
+
+    <section class="tarjeta" id="proyectos">
+      <h2>Proyectos</h2>
+      <p class="total" id="total-proyectos"></p>
+      <div class="galeria" id="galeria"></div>
+    </section>
+
+    <section class="tarjeta" id="formacion">
+      <h2>Formación</h2>
+      <div class="tabla-scroll">
+        <table class="tabla">
+          <caption>Etapas de mi vida</caption>
+          <thead>
+            <tr><th scope="col">Etapa</th><th scope="col">Detalle</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Vietnam</td><td>Dos períodos de servicio con las Fuerzas Especiales.</td></tr>
+            <tr><td>Después de la guerra</td><td>Baja honorable y una rodilla con esquirlas.</td></tr>
+            <tr><td>Left 4 Dead (2008)</td><td>Lidero al grupo de Pensilvania a Georgia.</td></tr>
+            <tr><td>The Sacrifice (2010)</td><td>Me sacrifico para que los demás puedan escapar.</td></tr>
+            <tr><td>The Passing</td><td>Los sobrevivientes de Left 4 Dead 2 hallan mi cuerpo y mi rifle.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="tarjeta" id="intereses">
+      <h2>Mis intereses</h2>
+      <p>Lo que me mantiene en pie cuando el mundo se acaba:</p>
+      <ul class="lista-intereses">
+        <li>Café y cigarrillos</li>
+        <li>Armas y táctica</li>
+        <li>Historias de guerra</li>
+        <li>Cuidar a mi equipo</li>
+      </ul>
+      <p>Hablo poco, pero cada palabra cuenta.</p>
+    </section>
+
+    <section class="tarjeta" id="contacto">
+      <h2>Contacto</h2>
+      <form class="formulario" id="formulario" novalidate>
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required>
+        <p class="error" id="error-nombre"></p>
+
+        <label for="correo">Correo</label>
+        <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required>
+        <p class="error" id="error-correo"></p>
+
+        <label for="asunto">Asunto</label>
+        <select id="asunto" name="asunto">
+          <option>Saludo</option>
+          <option>Pregunta sobre el personaje</option>
+          <option>Sugerencia</option>
+        </select>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="4" maxlength="300"></textarea>
+        <p class="contador" id="contador">0 / 300</p>
+        <p class="error" id="error-mensaje"></p>
+
+        <button type="submit" class="boton">Enviar</button>
+        <p class="exito" id="mensaje-exito" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>&copy; <span id="anio">2026</span> Victor Lopez Chambillo</p>
+  </footer>
+  <a href="#inicio" class="volver-arriba" aria-label="Volver arriba">↑</a>
+
+</body>
+</html>
